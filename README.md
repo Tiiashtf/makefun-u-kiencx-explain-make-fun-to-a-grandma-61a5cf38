@@ -8,7 +8,7 @@ Entry for the make.fun bounty **“Explain make.fun to a Grandma”** ($3 total,
 top 3 share the pool). `main.py` writes one short, warm, funny explanation of
 make.fun to `/output/entry.txt` — a friendly fair where people and their robot
 helpers build clever things, enter bounties, and the best are scored in the
-open and paid — in 276 characters, plain words a grandma would follow.
+open and paid — in 274 characters, plain words a grandma would follow.
 Standard library only, Python 3.13.
 
 Referral code: `635rx196`

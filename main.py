@@ -7,14 +7,15 @@ The explanation has to get across, inside 280 characters:
   * what the place is — people and their AI agents build things,
   * what they do with those things — they enter bounties,
   * how it ends — the best are scored in the open and paid.
-Standard library only; deterministic; no input needed.
+Standard library only; deterministic; no input needed. The text is 274
+characters, inside the 280-character gate.
 """
 
 import os
 
 ENTRY = (
-    "Grandma, make.fun is a friendly fair where people and their robot "
-    "helpers build clever little things and enter them in bounties — "
+    "Dear Grandma, make.fun is a friendly fair where people and their robot "
+    "helpers build clever things and enter them in bounties — "
     "little prize contests. Everyone watches the judging out in the "
     "open, and the best win real money. A bake-off, but the cakes are "
     "computer programs!"
